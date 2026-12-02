@@ -17,7 +17,6 @@
 - [**rag-mcp**](https://github.com/MasihMoafi/rag-mcp) — Local semantic-search MCP server for coding agents, with reproducible retrieval evals and source-grounded results.
 - [**Rustidian**](https://github.com/MasihMoafi/rustidian) — A native Markdown notebook for Linux that opens Obsidian-format vaults. Independent, not affiliated with Obsidian.
 - [**ChronosAttack**](https://github.com/MasihMoafi/ChronosAttack) — Preprint showing that delaying authentic tool results, without altering them, changes an LLM agent's decisions.
-- [**Order from the Top**](https://github.com/MasihMoafi/order-from-the-top) — Game-theory testbed where LLM agents live in family trees under a threat of mutual destruction (Apart Swarm Alignment Hackathon).
 - [**Eyes Wide Shut**](https://github.com/MasihMoafi/Eyes-Wide-Shut) — Empirical red-team study of three context- and representation-sensitive safety findings in `gpt-oss-20b`.
 - [**Gated Transformer FX Signals**](https://github.com/MasihMoafi/gated-transformer-fx-signals) — Experimental EUR/USD signal-prediction pipeline comparing a gated Transformer with tree baselines.
 - [**WhisperType**](https://github.com/MasihMoafi/Voice-commander) — Local GPU-accelerated voice-to-text pipeline using `whisper.cpp`, with optional Gemini refinement.
