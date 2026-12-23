@@ -1,5 +1,7 @@
 <div align="center">
 
+<a href="https://github.com/MasihMoafi/rustidian"><img src="assets/rustidian-christmas-knit.png" width="80" height="80" alt="Rustidian"></a>
+
 # Masih Moafi
 ## AI Engineer · Retrieval and LLM Agents
 ### Agent harnesses, retrieval systems, and research on cooperation and safety in LLM agents.
