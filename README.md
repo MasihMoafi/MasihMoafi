@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/MasihMoafi/rustidian"><img src="assets/rustidian-christmas-knit.png" width="80" height="80" alt="Rustidian"></a>
+<a href="https://github.com/MasihMoafi/rustidian"><img src="assets/rustidian-christmas-knit-faceless.png" width="80" height="80" alt="Rustidian"></a>
 
 # Masih Moafi
 ## AI Engineer · Retrieval and LLM Agents
