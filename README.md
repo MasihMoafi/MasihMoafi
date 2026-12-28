@@ -21,7 +21,7 @@
 - [**ChronosAttack**](https://github.com/MasihMoafi/ChronosAttack) — Preprint showing that delaying authentic tool results, without altering them, changes an LLM agent's decisions.
 - [**Eyes Wide Shut**](https://github.com/MasihMoafi/Eyes-Wide-Shut) — Empirical red-team study of three context- and representation-sensitive safety findings in `gpt-oss-20b`.
 - [**Gated Transformer FX Signals**](https://github.com/MasihMoafi/gated-transformer-fx-signals) — Experimental EUR/USD signal-prediction pipeline comparing a gated Transformer with tree baselines.
-- [**WhisperType**](https://github.com/MasihMoafi/Voice-commander) — Local GPU-accelerated voice-to-text pipeline using `whisper.cpp`, with optional Gemini refinement.
+- [**WhisperType**](https://github.com/MasihMoafi/WhisperType) — Dictate into a Linux editor or terminal. The current launcher sends audio to Codex or OpenRouter for transcription.
 
 <div align="center">
 
